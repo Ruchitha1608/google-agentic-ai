@@ -196,9 +196,9 @@ const ChatMessage = ({ message, chatHistory }) => {
 
     const handleShare = async () => {
         try {
-            let shareText = 'AgriAgent Chat:\n\n';
+            let shareText = 'Kisaan Sahayak Chat:\n\n';
             chatHistory.forEach(msg => {
-                const sender = msg.sender === 'user' ? 'You' : 'AgriAgent';
+                const sender = msg.sender === 'user' ? 'You' : 'Kisaan Sahayak';
                 const content = msg.type === 'document' ? `[Document: ${msg.content?.name || 'Unknown'}]` : (msg.content || '');
                 shareText += `${sender}: ${content}\n\n`;
             });
@@ -520,7 +520,7 @@ export default function VoiceChatInputScreen({ navigation, route }) {
         const context = route.params?.context;
         if (context) {
             setCurrentContext(context);
-            setChatTitle('AgriVoice');
+            setChatTitle('Kisaan ki Awaaz');
             setChatHistory([]);
         }
     }, [route.params?.context]);

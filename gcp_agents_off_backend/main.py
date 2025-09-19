@@ -19,8 +19,9 @@ load_dotenv()
 
 DATABASE_URL = os.getenv("DATABASE_URL", settings.DATABASE_URL) or "sqlite:///./sql_app.db"
 
-# Create FastAPI app
+
 app = FastAPI(title=" AgriRaise Backend", version="1.0.0")
+
 
 # Add CORS middleware
 from fastapi.middleware.cors import CORSMiddleware
@@ -81,7 +82,6 @@ async def generate_audio_endpoint(request: dict):
     except Exception as e:
         print(f"❌ Error in generate_audio_endpoint: {e}")
         return {"error": f"Processing error: {str(e)}"}
-
 
 @app.post("/audio_agent")
 async def audio_agent_endpoint(

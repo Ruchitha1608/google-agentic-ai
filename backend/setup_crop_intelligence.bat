@@ -12,7 +12,7 @@ pip install firebase-admin
 pip install google-generativeai
 
 REM Navigate to data insertion script
-cd "C:\Users\vinay\OneDrive\Desktop\unoff-google\google-agentic-ai\vin"
+cd "C:\Users\vinay\OneDrive\Desktop\unoff-google\google-agentic-ai\vinayak"
 
 REM Run data insertion script
 echo Running data insertion script...
