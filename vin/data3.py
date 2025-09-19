@@ -17,7 +17,7 @@ db = firestore.client()
 
 # --- MOCK RENTAL LISTINGS DATA ---
 owners = [
-    {'farmerId': 'f001', 'name': 'Vinayak Bhatia', 'village': 'Shirur, Maharashtra'},
+    {'farmerId': 'f001', 'name': 'Aak Bhatia', 'village': 'Shirur, Maharashtra'},
     {'farmerId': 'f002', 'name': 'Asha Patil', 'village': 'Baramati, Maharashtra'},
     {'farmerId': 'f003', 'name': 'Ramesh Pawar', 'village': 'Satara, Maharashtra'},
 ]

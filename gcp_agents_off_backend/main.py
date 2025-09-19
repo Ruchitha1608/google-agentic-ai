@@ -11,6 +11,7 @@ from typing import Optional, Any, Dict
 from dotenv import load_dotenv
 import os
 import shutil
+import tempfile, pathlib, json
 from services.speech_to_text import transcribe_audio
 from config.setting import settings
 
@@ -19,7 +20,7 @@ load_dotenv()
 DATABASE_URL = os.getenv("DATABASE_URL", settings.DATABASE_URL) or "sqlite:///./sql_app.db"
 
 # Create FastAPI app
-app = FastAPI(title="KisanKiAwaaz Backend", version="1.0.0")
+app = FastAPI(title=" AgriRaise Backend", version="1.0.0")
 
 # Add CORS middleware
 from fastapi.middleware.cors import CORSMiddleware
@@ -81,6 +82,7 @@ async def generate_audio_endpoint(request: dict):
         print(f"❌ Error in generate_audio_endpoint: {e}")
         return {"error": f"Processing error: {str(e)}"}
 
+
 @app.post("/audio_agent")
 async def audio_agent_endpoint(
     audio_file: UploadFile = File(...),
@@ -88,65 +90,62 @@ async def audio_agent_endpoint(
     session_id: str = Form(...),
     metadata: Optional[str] = Form(None)
 ):
+    temp_path = None
     try:
-        print(f"🎤 Received audio file: {audio_file.filename}")
-        
-        # Save the uploaded audio file temporarily
-        temp_audio_path = f"temp_{audio_file.filename}"
-        with open(temp_audio_path, "wb") as buffer:
-            shutil.copyfileobj(audio_file.file, buffer)
+        # Save upload to a guaranteed unique temp file
+        ext = pathlib.Path(audio_file.filename).suffix or ".bin"
+        tf = tempfile.NamedTemporaryFile(prefix="audio_", suffix=ext, delete=False)
+        temp_path = tf.name
+        tf.close()
+        with open(temp_path, "wb") as out_f:
+            shutil.copyfileobj(audio_file.file, out_f)
 
-        print(f"📁 Saved audio to: {temp_audio_path}")
+        size = os.path.getsize(temp_path)
+        print(f"📁 saved {temp_path} size={size}")
 
-        # Transcribe the audio file to text
-        transcribed_text, detected_language = transcribe_audio(temp_audio_path)
-        
-        print(f"🎵 Transcription result: {transcribed_text}")
+        if size == 0:
+            return JSONResponse({
+                "error": "empty_file",
+                "message": "Uploaded file is zero bytes. Ensure recorder stopped/flush before uploading."
+            }, status_code=400)
 
-        # Clean up the temporary file
-        os.remove(temp_audio_path)
+        # Transcribe (your existing function handles v1/v2 logic)
+        transcript, detected_language = transcribe_audio(temp_path)
 
-        if not transcribed_text:
-            return {"error": "Could not transcribe audio"}
+        # cleanup
+        try: os.remove(temp_path); temp_path = None
+        except: pass
 
-        # Prepare metadata with fixed location and temperature settings
-        try:
-            parsed_metadata = eval(metadata) if metadata else {}
-        except:
-            parsed_metadata = {}
-            
-        parsed_metadata.update({
-            'lat': 37.526194,  # Fixed latitude
-            'lon': -77.330009,  # Fixed longitude
-            'units': 'metric',  # Always use Celsius for temperature
-            'farmer_id': parsed_metadata.get('farmer_id', 'f001'),  # Default farmer_id if not provided
-        })
+        if not transcript:
+            return JSONResponse({"error": "could_not_transcribe"}, status_code=422)
 
-        # Prepare the request for the existing agent endpoint
+        # Build agent request and call your existing agent_with_audio flow
+        parsed_metadata = {}
+        if metadata:
+            try: parsed_metadata = json.loads(metadata)
+            except: parsed_metadata = {}
+
         agent_request = AgentRequest(
-            user_prompt=transcribed_text,
+            user_prompt=transcript,
             metadata=parsed_metadata,
             user_id=user_id,
             session_id=session_id
         )
-
-        print(agent_request)
-
-        # Call the existing agent endpoint with audio support
         result = await agent_endpoint_with_audio(agent_request)
-        
-        # Add the transcribed text to the result
-        result["transcribed_text"] = transcribed_text
-        result["detected_language"] = detected_language
-        
-        print(f"✅ Audio agent response: {result}")
+
+        result["transcribed_text"] = transcript
+        result["detected_language"] = detected_language or "unknown"
         return result
-        
+
     except Exception as e:
-        print(f"❌ Error in audio_agent_endpoint: {e}")
-        return {"error": f"Processing error: {str(e)}"}
+        print("❌ /audio_agent error:", e)
+        return JSONResponse({"error":"processing_error","message":str(e)}, status_code=500)
+    finally:
+        if temp_path and os.path.exists(temp_path):
+            try: os.remove(temp_path)
+            except: pass
 
-
+            
 @app.post("/agent")
 async def agent_endpoint(request: AgentRequest):
     try:

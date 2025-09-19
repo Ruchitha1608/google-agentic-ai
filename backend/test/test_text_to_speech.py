@@ -12,7 +12,7 @@ import base64
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 # Set Google credentials
-SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', 'vinayak', 'creds_gcp.json')
+SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', 'vin', 'creds_gcp.json')
 os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = os.path.abspath(SERVICE_ACCOUNT_PATH)
 
 from services.text_to_speech import text_to_speech, detect_language, get_audio_url

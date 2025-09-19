@@ -8,7 +8,7 @@ from services.text_to_speech import text_to_speech, detect_language
 
 router = APIRouter()
 
-SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vinayak', 'creds_gcp.json')
+SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vin', 'creds_gcp.json')
 
 # Global memory instance to persist conversation across requests
 from langchain.memory import ConversationBufferMemory

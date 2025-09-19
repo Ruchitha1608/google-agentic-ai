@@ -76,12 +76,12 @@ python test_document_generation.py
   "scheme_name": "PM-KISAN",
   "phone_number": "+917020744317",
   "farmer_data": {
-    "name": "Vinayak Bhatia",
+    "name": "Aak Bhatia",
     "father_name": "Suresh Sharma",
-    "phoneNumber": "+91 98765 43210",
-    "village": "Shirur, Maharashtra",
-    "district": "Pune",
-    "state": "Maharashtra",
+    "phoneNumber": "+91 9676394453",
+    "village": "Hyderabad, Telanagana",
+    "district": "Hyderabad",
+    "state": "Telanagana",
     "pincode": "411046",
     "farmSize": "5 acres",
     "aadhaar_number": "1234-5678-9012",
@@ -160,9 +160,9 @@ curl -X POST "http://localhost:8000/document/generate-pdf" \
     "scheme_name": "PM-KISAN",
     "phone_number": "+917020744317",
     "farmer_data": {
-      "name": "Vinayak Bhatia",
-      "phoneNumber": "+91 98765 43210",
-      "village": "Shirur, Maharashtra",
+      "name": "Aak Bhatia",
+      "phoneNumber": "+91 9676394453",
+      "village": "Hyderabad, Telanagana",
       "farmSize": "5 acres"
     }
   }'

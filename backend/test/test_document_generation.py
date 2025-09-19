@@ -23,12 +23,12 @@ async def test_document_generation():
     try:
         # Test farmer data
         farmer_data = {
-            "name": "Vinayak Bhatia",
+            "name": "Ramesh Sharma",
             "father_name": "Suresh Sharma",
             "phoneNumber": "+91 98765 43210",
-            "village": "Shirur, Maharashtra",
-            "district": "Pune",
-            "state": "Maharashtra",
+            "village": "Hyderabad, Telangana",
+            "district": "Hyderabad",
+            "state": "Telangana",
             "pincode": "411046",
             "farmSize": "5 acres",
             "aadhaar_number": "1234-5678-9012",

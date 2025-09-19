@@ -21,7 +21,7 @@ class WhatsAppMessage(BaseModel):
 
 @router.post("/chat/rag/whatsapp")
 async def whatsapp_webhook(request: Request):
-    SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vinayak', 'creds_gcp.json')
+    SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vin', 'creds_gcp.json')
 
     os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = os.path.abspath(SERVICE_ACCOUNT_PATH)
 

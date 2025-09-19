@@ -32,7 +32,7 @@ db = firestore.client()
 # --- MOCK DATA FOR ONE FARMER ---
 farmer = {
     'farmerId': 'f001',
-    'name': 'Vinayak Bhatia',
+    'name': 'Aak Bhatia',
     'profileImage': 'https://randomuser.me/api/portraits/men/31.jpg',
     'village': 'Shirur, Maharashtra',
     'phoneNumber': '+91 98765 43210',
@@ -143,8 +143,8 @@ farmer = {
         ]},
     ],
     'documents': [
-        {'id': 'd1', 'title': 'Land Ownership Affidavit', 'time': '2024-06-10T10:24:00', 'type': 'affidavit', 'status': 'completed', 'fields': {'owner': 'Vinayak Patil', 'village': 'Shirur'}},
-        {'id': 'd2', 'title': 'Crop Insurance', 'time': '2024-06-12T11:00:00', 'type': 'insurance', 'status': 'completed', 'fields': {'insured': 'Vinayak Bhatia', 'crop': 'Wheat'}},
+        {'id': 'd1', 'title': 'Land Ownership Affidavit', 'time': '2024-06-10T10:24:00', 'type': 'affidavit', 'status': 'completed', 'fields': {'owner': 'Aak Bhatia', 'village': 'Shirur'}},
+        {'id': 'd2', 'title': 'Crop Insurance', 'time': '2024-06-12T11:00:00', 'type': 'insurance', 'status': 'completed', 'fields': {'insured': 'Aak Bhatia', 'crop': 'Wheat'}},
         {'id': 'd3', 'title': 'Veterinary Bill', 'time': '2024-06-15T09:00:00', 'type': 'bill', 'status': 'completed', 'fields': {'animal': 'Shyam', 'amount': 700}},
         {'id': 'd4', 'title': 'Soil Test Report', 'time': '2024-06-18T11:00:00', 'type': 'report', 'status': 'completed', 'fields': {'crop': 'Onion', 'ph': 6.7}},
         {'id': 'd5', 'title': 'Chickpea Certification', 'time': '2024-06-20T12:00:00', 'type': 'certificate', 'status': 'completed', 'fields': {'crop': 'Chickpea', 'certifiedBy': 'Govt. of Maharashtra'}},

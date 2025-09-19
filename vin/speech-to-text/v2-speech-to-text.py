@@ -16,7 +16,7 @@ client = speech.SpeechClient()
 
 # You'll need your Google Cloud Project ID
 # Best practice: set this as an environment variable or retrieve dynamically
-PROJECT_ID = 'artful-bonsai-466409-b9'
+PROJECT_ID = 'genai-agri'
 if not PROJECT_ID:
     logging.error("GOOGLE_CLOUD_PROJECT environment variable not set.")
     PROJECT_ID = input("Please enter your Google Cloud Project ID: ")
@@ -32,7 +32,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 # You'll need your Google Cloud Project ID
 # Best practice: set this as an environment variable or retrieve dynamically
-PROJECT_ID = 'artful-bonsai-466409-b9'
+PROJECT_ID = 'genai-agri'
 if not PROJECT_ID:
     raise ValueError("GOOGLE_CLOUD_PROJECT environment variable not set. Please set it (e.g., export GOOGLE_CLOUD_PROJECT='your-project-id').")
 

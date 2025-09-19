@@ -62,7 +62,7 @@ def test_audio_agent():
         return False
 
 if __name__ == "__main__":
-    print("🧪 Testing KisanKiAwaaz Backend...")
+    print("🧪 Testing AgriRaise Backend...")
     print("=" * 50)
     
     # Test health endpoint

@@ -13,11 +13,11 @@ import IonIcon from 'react-native-vector-icons/Ionicons';
 
 const ContactUPIDetailScreen = ({ navigation, route }) => {
   const defaultContact = {
-    name: 'VinnayAk',
+    name: 'Ramesh Ak',
     phone: '+91 99306 79651',
-    bankingName: 'VINAYAK PREM BHATIA',
+    bankingName: 'Ramesh S Akolkar',
     joined: 'September 2020',
-    initial: 'V',
+    initial: 'R',
     color: '#059669',
     payment: {
       type: 'Payment to you',
@@ -30,7 +30,7 @@ const ContactUPIDetailScreen = ({ navigation, route }) => {
   // Example for more contacts:
   const contacts = [
     { name: 'Kamlesh Yadaw', phone: '+91 98765 43210', bankingName: 'KAMLESH SO RAMNIWAS', joined: 'Jan 2021', initial: 'K', color: '#2563eb' },
-    { name: 'Vivek Bhatia', phone: '+91 91234 56789', bankingName: 'VIVEK PREM BHATIA', joined: 'Feb 2022', initial: 'VB', color: '#f59e42' },
+    { name: 'Ramesh Ak', phone: '+91 91234 56789', bankingName: 'RAMESH S AKOLKAR', joined: 'Feb 2022', initial: 'R', color: '#f59e42' },
   ];
   const contact = route?.params?.contact ? { ...defaultContact, ...route.params.contact, payment: { ...defaultContact.payment, ...route.params.contact.payment } } : defaultContact;
 

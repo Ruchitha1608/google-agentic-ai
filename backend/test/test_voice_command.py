@@ -24,9 +24,9 @@ def find_sample_audio():
         current_dir / "uploaded.wav",
         current_dir / "routers" / "sample.wav",
         current_dir / "routers" / "uploaded.wav",
-        current_dir / ".." / "vinayak" / "sample.wav",
-        current_dir / ".." / "vinayak" / "uploaded.wav",
-        current_dir / ".." / "vinayak" / "speech-to-text" / "test_audio.wav",
+        current_dir / ".." / "vin" / "sample.wav",
+        current_dir / ".." / "vin" / "uploaded.wav",
+        current_dir / ".." / "vin" / "speech-to-text" / "test_audio.wav",
     ]
     
     for path in possible_paths:

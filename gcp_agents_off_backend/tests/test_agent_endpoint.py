@@ -8,7 +8,7 @@ import json
 from datetime import datetime
 
 # Backend URL
-BACKEND_URL = "http://10.215.221.37:8000/agent"
+BACKEND_URL = "http://localhost:8000/agent"
 
 def test_calendar_event_creation():
     """Test creating a calendar event through the agent"""

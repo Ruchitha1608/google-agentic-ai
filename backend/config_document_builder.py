@@ -8,7 +8,7 @@ from typing import Dict, List
 
 class DocumentBuilderConfig:
     # Google AI Configuration
-    GOOGLE_API_KEY = "AIzaSyD3K4HNxRHnfATZ6n_nln3MnpdOPqoHZRs"
+    GOOGLE_API_KEY = "AIzaSyBvX0Z2BdpYePz05ymzZ8ZsoC2bO3iTjR8"
     GEMINI_MODEL = "gemini-2.0-flash-exp"
     GEMINI_TEMPERATURE = 0.7
     GEMINI_MAX_TOKENS = 8192

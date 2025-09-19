@@ -7,8 +7,8 @@ import time
 
 # --- CONFIG ---
 FIREBASE_KEY_PATH = 'serviceAccountKey.json'  # Path to your Firebase service account key
-DISTRICT = 'Buldhana'
-STATE = 'Maharashtra'
+DISTRICT = 'Hyderabad'
+STATE = 'Telangana'
 
 COMMODITIES = [
     'Toria', 'Tube Flower', 'Tube Rose(Double)', 'Tube Rose(Loose)', 'Tube Rose(Single)', 'Turmeric', 'Turmeric (raw)', 'Turnip', 'Walnut', 'Water Melon', 'Wheat', 'Wheat Atta', 'White Muesli', 'White Peas', 'White Pumpkin', 'Wood', 'Wool', 'Yam', 'Yam (Ratalu)', 'basil', 'Chilly Capsicum', 'Chow Chow', 'Chrysanthemum', 'Chrysanthemum(Loose)', 'Cinamon(Dalchini)', 'Cloves', 'Cluster beans', 'Coca', 'Cock', 'Cocoa', 'Coconut', 'Coconut Oil', 'Coconut Seed', 'Coffee', 'Colacasia', 'Copra', 'Coriander(Leaves)', 'Corriander seed', 'Cotton', 'Cotton Seed',

@@ -5,7 +5,7 @@ from google.cloud import storage
 import base64
 import uuid
 
-SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vinayak', 'serviceAccountKey.json')
+SERVICE_ACCOUNT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'vin', 'serviceAccountKey.json')
 
 # Ensure GOOGLE_APPLICATION_CREDENTIALS is set for Google Cloud Storage
 if not os.environ.get('GOOGLE_APPLICATION_CREDENTIALS'):

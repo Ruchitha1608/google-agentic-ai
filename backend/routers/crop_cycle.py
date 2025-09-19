@@ -23,7 +23,7 @@ try:
 except:
     # Initialize if not already done
     import os
-    cred_path = os.path.join(os.path.dirname(__file__), '..', 'vinayak', 'serviceAccountKey.json')
+    cred_path = os.path.join(os.path.dirname(__file__), '..', 'vin', 'serviceAccountKey.json')
     if os.path.exists(cred_path):
         from firebase_admin import credentials
         cred = credentials.Certificate(cred_path)

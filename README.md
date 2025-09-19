@@ -1,18 +1,9 @@
-# 🌾 Kisan Sahayak - AI-Powered Agricultural Assistant
-
-> *Empowering farmers with intelligent solutions through cutting-edge AI technology*
-
-[![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)](https://firebase.google.com/)
-
----
+# 🌾 AgriAgent - AI-Powered Agricultural Assistant
+ *Empowering farmers with intelligent solutions through cutting-edge AI technology*
 
 ## 🚀 Quick Start Overview
 
-Kisan Sahayak is a revolutionary agricultural assistant that combines AI agents, speech processing, and real-time data to help farmers make informed decisions. Our architecture consists of:
+Agri Agent  is a revolutionary agricultural assistant that combines AI agents, speech processing, and real-time data to help farmers make informed decisions. Our architecture consists of:
 
 - **📱 Mobile App** - React Native frontend
 - **🔧 Individual APIs Backend** - Core functionalities (Port 8000)
@@ -27,7 +18,7 @@ Kisan Sahayak is a revolutionary agricultural assistant that combines AI agents,
 ├── 📱 MyApp/                    # React Native Mobile Application
 ├── 🔧 backend/                  # Individual APIs & Core Services
 ├── 🤖 gcp_agents_off_backend/   # GCP AI Agents & Intelligence Layer
-└── 👤 vinayak/                  # Configuration & Credentials
+└── 👤 vin/                  # Configuration & Credentials
 ```
 
 ---
@@ -80,7 +71,7 @@ cd backend
 
 **Create Virtual Environment:**
 ```bash
-python -m venv myenv
+
 myenv\Scripts\activate  # Windows
 # source myenv/bin/activate  # macOS/Linux
 ```
@@ -153,21 +144,14 @@ Create a `.env` file in the `gcp_agents_off_backend/` directory:
 
 > End-to-end agentic AI system: real-time voice agents, offline-first RAG, WhatsApp automation, safety guardrails, and a production mobile app — shipped fast, battle-tested, and scalable.
 
-[![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/)
-[![Vertex AI](https://img.shields.io/badge/Vertex%20AI-1A73E8?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/vertex-ai)
-[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
-
 
 ## 🔥 Executive Summary
 
-- Built a full agentic platform in 7 days: mobile app (React Native), two FastAPI backends, and GCP agent runner.
+- Mobile app (React Native), two FastAPI backends, and GCP agent runner.
 - Live voice agents with end-to-end context, speech-to-text and text-to-speech, streaming responses, and WhatsApp workflows.
 - Safety-critical suicide-prevention flow with auto-detection triggers and live calling integration (Bland AI/Twilio-ready).
 - Hybrid online/offline RAG with embeddings, intent detection, and graceful fallback — works in low-connectivity environments.
 - Document builder with professional PDF generation (ReportLab), document templating, and WhatsApp delivery.
-- Production-minded engineering: stateless services, CORS, typed models, health endpoints, test scripts, and docs.
 
 
 ## 🏗️ Monorepo Layout
@@ -338,6 +322,7 @@ cd ..\backend
 python -m venv myenv
 ./myenv/Scripts/Activate.ps1
 pip install -r requirements.txt
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 

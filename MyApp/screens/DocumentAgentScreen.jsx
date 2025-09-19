@@ -263,9 +263,9 @@ export default function DocumentAgentScreen({ navigation }) {
       setProfileError(error.message);
       // Use default profile data if API fails
       setFarmerProfile({
-        name: 'Vinayak Bhatia',
-        phoneNumber: '+91 98765 43210',
-        village: 'Shirur, Maharashtra',
+        name: 'Aak Bhatia',
+        phoneNumber: '+91 9676394453',
+        village: 'Hyderabad, Telangana',
         farmSize: '5 acres'
       });
     } finally {
@@ -339,9 +339,9 @@ export default function DocumentAgentScreen({ navigation }) {
           farmer_data: {
             ...farmerProfile,
             ...formData, // Include user input data
-            name: farmerProfile?.name || formData.farmer_name || 'Vinayak Bhatia',
-            phoneNumber: farmerProfile?.phoneNumber || formData.mobile_number || '+91 98765 43210',
-            village: farmerProfile?.village || formData.village || 'Shirur, Maharashtra',
+            name: farmerProfile?.name || formData.farmer_name || 'Aak Bhatia',
+            phoneNumber: farmerProfile?.phoneNumber || formData.mobile_number || '+91 9676394453',
+            village: farmerProfile?.village || formData.village || 'Hyderabad, Telangana',
             farmSize: farmerProfile?.farmSize || formData.land_area || '5 acres'
           }
         })
@@ -375,16 +375,16 @@ export default function DocumentAgentScreen({ navigation }) {
   const simulateAutoFill = async () => {
     // Use farmer profile data if available, otherwise use default
     const autoFillData = {
-      farmer_name: farmerProfile?.name || 'Vinayak Bhatia',
-      father_name: 'Suresh Sharma', 
-      mobile_number: farmerProfile?.phoneNumber || '+91 98765 43210',
+      farmer_name: farmerProfile?.name || 'Aak Bhatia',
+      father_name: 'Ram Sharma', 
+      mobile_number: farmerProfile?.phoneNumber || '+91 9676394453',
       aadhaar_number: '1234-5678-9012',
       bank_account: 'SBI12345678901',
       ifsc_code: 'SBIN0001234',
-      village: farmerProfile?.village || 'Shirur, Maharashtra',
-      district: 'Pune',
-      state: 'Maharashtra',
-      pin_code: '411046',
+      village: farmerProfile?.village || 'Hyderabad, Telangana',
+      district: 'Hyderabad',
+      state: 'Telangana',
+      pin_code: '500084',
       land_area: farmerProfile?.farmSize || '5 acres',
       // Leave these fields empty for user input
       crop_type: '', // User must specify crop type

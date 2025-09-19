@@ -1,5 +1,5 @@
 {
-  "app.title": "Kisaan AI",
+  "app.title": "AGRI AI",
   "common.ok": "OK",
   "common.cancel": "Cancel",
   "common.error": "Error",
@@ -32,7 +32,7 @@
   "login.allow": "Allow",
   "login.invalid_phone": "Please enter a valid 10-digit phone number.",
 
-  "choice.title": "Kisaan AI",
+  "choice.title": "AGRI AI",
   "choice.subtitle": "Select Your Interaction Mode",
   "choice.voice_pilot": "Voice Pilot",
   "choice.manual_mode": "Manual Mode",
@@ -90,8 +90,8 @@
   "location.farm_area": "Farm Area",
   "location.acres": "acres",
 
-  "voicechat.title": "Kisaan AI",
-  "voicechat.placeholder": "Ask Kisaan AI",
+  "voicechat.title": "AGRI AI",
+  "voicechat.placeholder": "Ask AGRI AI",
   "voicechat.new_chat": "Untitled Chat",
   "voicechat.just_a_sec": "Just a sec...",
   "voicechat.thinking": "Just a sec...",

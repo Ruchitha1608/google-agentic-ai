@@ -29,7 +29,7 @@
    ```json
    {
      "action": "chat",
-     "summary": "Hello Vinayak! I can certainly help you find your notes..."
+     "summary": "Hello Ruchitha! I can certainly help you find your notes..."
    }
    ```
 
@@ -75,7 +75,7 @@ curl -X POST "http://192.168.0.111:8000/voice-command/" \
 ```json
 {
   "action": "chat",
-  "summary": "Hello Vinayak! I can certainly help you find your notes. You have several recent chats and documents saved.\n\nHere are your most recent chat notes:\n* July 24, 2025: Several 'Untitled Chat' entries.\n* July 23, 2025: Many 'New Chat' and 'Untitled Chat' entries...\n\nIs there a specific note or topic you were looking for?"
+  "summary": "Hello Ramesh! I can certainly help you find your notes. You have several recent chats and documents saved.\n\nHere are your most recent chat notes:\n* July 24, 2025: Several 'Untitled Chat' entries.\n* July 23, 2025: Many 'New Chat' and 'Untitled Chat' entries...\n\nIs there a specific note or topic you were looking for?"
 }
 ```
 
@@ -83,7 +83,7 @@ curl -X POST "http://192.168.0.111:8000/voice-command/" \
 ```json
 {
   "action": "weather",
-  "response": "Hello Vinayak! Here's the weather update for Buldana, Maharashtra today:\n\nThe current temperature is 23.93°C, and it feels like 24.55°C. The sky is covered with overcast clouds. Humidity is at 83%, and the wind is blowing from the west-southwest at 2.88 m/s, with gusts up to 6.65 m/s. The pressure is 999 hPa. Sunrise was at 6:16 AM and sunset will be at 7:46 PM.\n\nIs there anything specific you need to know about the weather for your farm activities today?"
+  "response": "Hello Ramesh! Here's the weather update for Buldana, Maharashtra today:\n\nThe current temperature is 23.93°C, and it feels like 24.55°C. The sky is covered with overcast clouds. Humidity is at 83%, and the wind is blowing from the west-southwest at 2.88 m/s, with gusts up to 6.65 m/s. The pressure is 999 hPa. Sunrise was at 6:16 AM and sunset will be at 7:46 PM.\n\nIs there anything specific you need to know about the weather for your farm activities today?"
 }
 ```
 
@@ -91,7 +91,7 @@ curl -X POST "http://192.168.0.111:8000/voice-command/" \
 ```json
 {
   "action": "cattle_management",
-  "response": "Hello Vinayak! It's great to connect with you. You have a diverse set of livestock on your farm in Shirur, Maharashtra. Your animals include:\n* Gauri (Cow)\n* Moti (Goat)\n* Shyam (Buffalo)\n* Chikki (Hen)\n\nI also see that you have a Routine Cattle Health Check scheduled for all your cattle on July 20, 2025. This is excellent for ensuring their continued well-being!\n\nIs there anything specific you would like to know about managing Gauri, Moti, Shyam, or Chikki?"
+  "response": "Hello Ramesh! It's great to connect with you. You have a diverse set of livestock on your farm in Shirur, Maharashtra. Your animals include:\n* Gauri (Cow)\n* Moti (Goat)\n* Shyam (Buffalo)\n* Chikki (Hen)\n\nI also see that you have a Routine Cattle Health Check scheduled for all your cattle on July 20, 2025. This is excellent for ensuring their continued well-being!\n\nIs there anything specific you would like to know about managing Gauri, Moti, Shyam, or Chikki?"
 }
 ```
 

@@ -14,7 +14,7 @@ from services.firebase import db
 from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
 
-GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY", "AIzaSyDd0ah4WW1JlpP68xkZkTMphANAZo8IK9A")
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY", "AIzaSyBvX0Z2BdpYePz05ymzZ8ZsoC2bO3iTjR8")
 model = ChatGoogleGenerativeAI(model="gemini-2.5-flash", google_api_key=GOOGLE_API_KEY)
 # embedding_model = SentenceTransformer('all-MiniLM-L6-v2')  # Temporarily disabled
 

@@ -19,7 +19,7 @@ def test_endpoint():
         "scheme_name": "PM-KISAN",
         "phone_number": "+917020744317",
         "farmer_data": {
-            "name": "Vinayak Bhatia",
+            "name": "AK Bhatia",
             "father_name": "Suresh Sharma",
             "phoneNumber": "+91 98765 43210",
             "village": "Shirur, Maharashtra",

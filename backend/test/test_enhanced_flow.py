@@ -20,7 +20,7 @@ def test_enhanced_document_generation():
         "phone_number": "+917020744317",
         "farmer_data": {
             # Auto-filled from profile
-            "name": "Vinayak Bhatia",
+            "name": "AK Bhatia",
             "father_name": "Suresh Sharma",
             "phoneNumber": "+91 98765 43210",
             "village": "Shirur, Maharashtra",
@@ -120,7 +120,7 @@ def test_missing_user_input():
         "phone_number": "+917020744317",
         "farmer_data": {
             # Auto-filled from profile only
-            "name": "Vinayak Bhatia",
+            "name": "AK Bhatia",
             "phoneNumber": "+91 98765 43210",
             "village": "Shirur, Maharashtra",
             "farmSize": "5 acres",

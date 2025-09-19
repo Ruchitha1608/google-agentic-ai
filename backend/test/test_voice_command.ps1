@@ -34,8 +34,8 @@ function Find-SampleAudio {
         ".\uploaded.wav", 
         ".\routers\sample.wav",
         ".\routers\uploaded.wav",
-        "..\vinayak\sample.wav",
-        "..\vinayak\uploaded.wav"
+        "..\vink\sample.wav",
+        "..\vin\uploaded.wav"
     )
     
     foreach ($path in $possiblePaths) {
